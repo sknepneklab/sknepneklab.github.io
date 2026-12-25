@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tutorials | Sknepnek group - Biological physics</title>
+  <meta name="description" content="Explore tissue mechanics in WebVM, implement a vertex model or simulate active Brownian particles.">
+  <link rel="icon" href="images/cells.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="images/cells.svg" width="46" height="46" alt="">Sknepnek group</a>
+      <nav aria-label="Main">
+        <a href="index.html">Research</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="software.html">Software</a>
+        <a href="tutorials.html" aria-current="page">Tutorials</a>
+        <a href="join.html">Join us</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap inside">
+      <h1>Tutorials</h1>
+      <article class="tutorial">
+        <a class="figure" href="https://sknepneklab.github.io/WebVM/"><img src="images/webvm.svg" alt="Open WebVM, a simulation of a tissue made of polygonal cells."></a>
+        <div>
+          <h2>WebVM</h2>
+          <p class="role">Vertex Model Explorer</p>
+          <p>What makes a tissue rigid or fluid? In this guided simulation, every polygon represents a cell. Change the shape the cells prefer and watch how easily they move past one another.</p>
+          <p>Try cutting a wound or forcing two cells to exchange neighbours. The simulation runs in your browser, with no installation required.</p>
+          <a class="action" href="https://sknepneklab.github.io/WebVM/">Open tutorial</a>
+          &nbsp; <a href="https://github.com/sknepneklab/WebVM">WebVM on GitHub</a>
+        </div>
+      </article>
+      <article class="tutorial divided">
+        <a class="figure" href="https://github.com/sknepneklab/VMTutorial"><img src="images/vmtutorial.svg" alt="Polygons in a simulated tissue coloured by their number of sides."></a>
+        <div>
+          <h2>VMTutorial</h2>
+          <p class="role">Building a vertex model</p>
+          <p>How do the corners of a cell move when its neighbours pull on it? Work through a simple vertex model written in C++ and run simulations from Python.</p>
+          <p>Stretch a sheet of cells, watch it relax and explore what changes when the cells propel themselves.</p>
+          <a class="action" href="https://github.com/sknepneklab/VMTutorial">View VMTutorial on GitHub</a>
+        </div>
+      </article>
+      <article class="tutorial divided">
+        <a class="figure" href="https://github.com/sknepneklab/ABPTutorial"><img src="images/particles.png" alt="A dense cluster of active Brownian particles."></a>
+        <div>
+          <h2>ABPTutorial</h2>
+          <p class="role">Simulating active Brownian particles</p>
+          <p>Start with a two-dimensional Python simulation of particles that propel themselves and randomly change direction.</p>
+          <p>In the next two lessons, speed up the simulation by moving the most demanding calculations to C++ and then running them on a graphics processor.</p>
+          <a class="action" href="https://github.com/sknepneklab/ABPTutorial">View ABPTutorial on GitHub</a>
+        </div>
+      </article>
+      <section class="divided notice">
+        <h2>Disclaimer</h2>
+        <p>We provide these tutorials and the accompanying software “as is”, without warranty. Please check any results independently. We accept no responsibility for errors, loss or damage arising from their use.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div><strong>Sknepnek group</strong><br>Biological physics · <a href="https://www.dundee.ac.uk/">University of Dundee</a></div>
+      <div><a href="mailto:r.sknepnek@dundee.ac.uk">r.sknepnek@dundee.ac.uk</a><br><a href="https://github.com/sknepneklab">GitHub</a> &nbsp; · &nbsp; <a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
