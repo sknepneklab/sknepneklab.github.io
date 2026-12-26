@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tutorials | Sknepnek group - Biological physics</title>
+  <title>Demos and Tutorials | Sknepnek group - Biological physics</title>
   <meta name="description" content="Explore tissues in WebVM, swarms in WebSAMoS, crystals in WebThomson and elastic shells in WebShell. Build a vertex model or simulate active Brownian particles.">
   <link rel="icon" href="images/cells.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -18,7 +18,7 @@
         <a href="people.html">People</a>
         <a href="publications.html">Publications</a>
         <a href="software.html">Software</a>
-        <a href="tutorials.html" aria-current="page">Tutorials</a>
+        <a href="tutorials.html" aria-current="page">Demos and Tutorials</a>
         <a href="teaching.html">Teaching</a>
         <a href="join.html">Join us</a>
       </nav>
@@ -26,74 +26,83 @@
   </header>
   <main id="main">
     <div class="wrap inside">
-      <h1>Tutorials</h1>
-      <article class="tutorial">
-        <a class="figure" href="https://sknepneklab.github.io/WebVM/"><img src="images/webvm.svg" alt="Open WebVM, a simulation of a tissue made of polygonal cells."></a>
-        <div>
-          <h2>WebVM</h2>
-          <p class="role">Vertex Model Explorer</p>
-          <p>What makes a tissue rigid or fluid? In this guided simulation, every polygon represents a cell. Change the shape the cells prefer and watch how easily they move past one another.</p>
-          <p>Try cutting a wound or forcing two cells to exchange neighbours. The simulation runs in your browser, with no installation required.</p>
-          <a class="action" href="https://sknepneklab.github.io/WebVM/">Open tutorial</a>
-          &nbsp; <a href="https://github.com/sknepneklab/WebVM">WebVM on GitHub</a>
+      <h1>Demos and Tutorials</h1>
+      <section id="demos">
+        <div class="section-title">
+          <h2>Demos</h2>
+          <a href="#tutorials">Jump to tutorials</a>
         </div>
-      </article>
-      <article class="tutorial divided">
-        <a class="figure SAMoS" style="background:#fff" href="https://sknepneklab.github.io/WebSAMoS/"><img src="images/polar_sphere.png" alt="Open WebSAMoS. Arrows show a swarm circling a sphere between two poles."></a>
-        <div>
-          <h2>WebSAMoS</h2>
-          <p class="role">SAMoS Explorer</p>
-          <p>How does a swarm find a common direction on a curved surface? In “Swarm on a sphere”, watch self-propelled particles turn to follow their neighbours until the whole swarm circles the sphere.</p>
-          <p>Try “Curved surfaces” to see what changes when the swarm moves on a doughnut or a saddle. The simulations run in your browser.</p>
-          <a class="action" href="https://sknepneklab.github.io/WebSAMoS/">Open tutorial</a>
-          &nbsp; <a href="https://github.com/sknepneklab/WebSAMoS">WebSAMoS on GitHub</a>
-        </div>
-      </article>
-      <article class="tutorial divided">
-        <a class="figure" href="https://sknepneklab.github.io/WebThomson/"><img src="images/webthomson.png" alt="Open WebThomson. Two red particles each have five neighbours in a triangular lattice on a sphere."></a>
-        <div>
-          <h2>WebThomson</h2>
-          <p class="role">Thomson Explorer</p>
-          <p>How do particles that repel one another arrange themselves on a sphere? In a flat triangular crystal, each particle has six neighbours. Wrap that crystal around a sphere and the pattern has to break somewhere.</p>
-          <p>Open “Icosahedral crystals” and count the neighbours of a red particle. Can you find all twelve particles with just five neighbours? Then try “On a torus” and see what changes.</p>
-          <a class="action" href="https://sknepneklab.github.io/WebThomson/">Open tutorial</a>
-          &nbsp; <a href="https://github.com/sknepneklab/WebThomson">WebThomson on GitHub</a>
-        </div>
-      </article>
-      <article class="tutorial divided">
-        <a class="figure" href="https://sknepneklab.github.io/WebShell/"><img src="images/webshell.png" alt="Open WebShell. A simulated leaf with a rippled yellow rim and a smooth purple centre."></a>
-        <div>
-          <h2>WebShell</h2>
-          <p class="role">Shell Explorer</p>
-          <p>Why do lettuce leaves have frilly edges? When the rim grows faster than the centre, it becomes too long to lie flat. The sheet buckles into waves.</p>
-          <p>In “A leaf with a growing rim”, try “A much thinner leaf”. Yellow marks the most growth and purple the least. Then choose “Let the middle grow” and watch the sheet form a dome.</p>
-          <a class="action" href="https://sknepneklab.github.io/WebShell/">Open tutorial</a>
-          &nbsp; <a href="https://github.com/sknepneklab/WebShell">WebShell on GitHub</a>
-        </div>
-      </article>
-      <article class="tutorial divided">
-        <a class="figure" href="https://github.com/sknepneklab/VMTutorial"><img src="images/vmtutorial.svg" alt="Polygons in a simulated tissue coloured by their number of sides."></a>
-        <div>
-          <h2>VMTutorial</h2>
-          <p class="role">Building a vertex model</p>
-          <p>How do the corners of a cell move when its neighbours pull on it? Work through a simple vertex model written in C++ and run simulations from Python.</p>
-          <p>Stretch a sheet of cells, watch it relax and explore what changes when the cells propel themselves.</p>
-          <a class="action" href="https://github.com/sknepneklab/VMTutorial">View VMTutorial on GitHub</a>
-        </div>
-      </article>
-      <article class="tutorial divided">
-        <a class="figure" href="https://github.com/sknepneklab/ABPTutorial"><img src="images/particles.png" alt="A dense cluster of active Brownian particles."></a>
-        <div>
-          <h2>ABPTutorial</h2>
-          <p class="role">Simulating active Brownian particles</p>
-          <p>Start with a two-dimensional Python simulation of particles that propel themselves and randomly change direction.</p>
-          <p>In the next two lessons, speed up the simulation by moving the most demanding calculations to C++ and then running them on a graphics processor.</p>
-          <a class="action" href="https://github.com/sknepneklab/ABPTutorial">View ABPTutorial on GitHub</a>
-        </div>
-      </article>
+        <article class="tutorial">
+          <a class="figure" href="https://sknepneklab.github.io/WebVM/"><img src="images/webvm.svg" alt="Open WebVM, a simulation of a tissue made of polygonal cells."></a>
+          <div>
+            <h3>WebVM</h3>
+            <p class="role">Vertex Model Explorer</p>
+            <p>What makes a tissue rigid or fluid? In this guided simulation, every polygon represents a cell. Change the shape the cells prefer and watch how easily they move past one another.</p>
+            <p>Try cutting a wound or forcing two cells to exchange neighbours. The simulation runs in your browser, with no installation required.</p>
+            <a class="action" href="https://sknepneklab.github.io/WebVM/">Open demo</a>
+            &nbsp; <a href="https://github.com/sknepneklab/WebVM">WebVM on GitHub</a>
+          </div>
+        </article>
+        <article class="tutorial">
+          <a class="figure SAMoS" style="background:#fff" href="https://sknepneklab.github.io/WebSAMoS/"><img src="images/polar_sphere.png" alt="Open WebSAMoS. Arrows show a swarm circling a sphere between two poles."></a>
+          <div>
+            <h3>WebSAMoS</h3>
+            <p class="role">SAMoS Explorer</p>
+            <p>How does a swarm find a common direction on a curved surface? In “Swarm on a sphere”, watch self-propelled particles turn to follow their neighbours until the whole swarm circles the sphere.</p>
+            <p>Try “Curved surfaces” to see what changes when the swarm moves on a doughnut or a saddle. The simulations run in your browser.</p>
+            <a class="action" href="https://sknepneklab.github.io/WebSAMoS/">Open demo</a>
+            &nbsp; <a href="https://github.com/sknepneklab/WebSAMoS">WebSAMoS on GitHub</a>
+          </div>
+        </article>
+        <article class="tutorial">
+          <a class="figure" href="https://sknepneklab.github.io/WebThomson/"><img src="images/webthomson.png" alt="Open WebThomson. Two red particles each have five neighbours in a triangular lattice on a sphere."></a>
+          <div>
+            <h3>WebThomson</h3>
+            <p class="role">Thomson Explorer</p>
+            <p>How do particles that repel one another arrange themselves on a sphere? In a flat triangular crystal, each particle has six neighbours. Wrap that crystal around a sphere and the pattern has to break somewhere.</p>
+            <p>Open “Icosahedral crystals” and count the neighbours of a red particle. Can you find all twelve particles with just five neighbours? Then try “On a torus” and see what changes.</p>
+            <a class="action" href="https://sknepneklab.github.io/WebThomson/">Open demo</a>
+            &nbsp; <a href="https://github.com/sknepneklab/WebThomson">WebThomson on GitHub</a>
+          </div>
+        </article>
+        <article class="tutorial">
+          <a class="figure" href="https://sknepneklab.github.io/WebShell/"><img src="images/webshell.png" alt="Open WebShell. A simulated leaf with a rippled yellow rim and a smooth purple centre."></a>
+          <div>
+            <h3>WebShell</h3>
+            <p class="role">Shell Explorer</p>
+            <p>Why do lettuce leaves have frilly edges? When the rim grows faster than the centre, it becomes too long to lie flat. The sheet buckles into waves.</p>
+            <p>In “A leaf with a growing rim”, try “A much thinner leaf”. Yellow marks the most growth and purple the least. Then choose “Let the middle grow” and watch the sheet form a dome.</p>
+            <a class="action" href="https://sknepneklab.github.io/WebShell/">Open demo</a>
+            &nbsp; <a href="https://github.com/sknepneklab/WebShell">WebShell on GitHub</a>
+          </div>
+        </article>
+      </section>
+      <section id="tutorials" class="divided">
+        <h2>Tutorials</h2>
+        <article class="tutorial">
+          <a class="figure" href="https://github.com/sknepneklab/VMTutorial"><img src="images/vmtutorial.svg" alt="Polygons in a simulated tissue coloured by their number of sides."></a>
+          <div>
+            <h3>VMTutorial</h3>
+            <p class="role">Building a vertex model</p>
+            <p>How do the corners of a cell move when its neighbours pull on it? Work through a simple vertex model written in C++ and run simulations from Python.</p>
+            <p>Stretch a sheet of cells, watch it relax and explore what changes when the cells propel themselves.</p>
+            <a class="action" href="https://github.com/sknepneklab/VMTutorial">View VMTutorial on GitHub</a>
+          </div>
+        </article>
+        <article class="tutorial">
+          <a class="figure" href="https://github.com/sknepneklab/ABPTutorial"><img src="images/particles.png" alt="A dense cluster of active Brownian particles."></a>
+          <div>
+            <h3>ABPTutorial</h3>
+            <p class="role">Simulating active Brownian particles</p>
+            <p>Start with a two-dimensional Python simulation of particles that propel themselves and randomly change direction.</p>
+            <p>In the next two lessons, speed up the simulation by moving the most demanding calculations to C++ and then running them on a graphics processor.</p>
+            <a class="action" href="https://github.com/sknepneklab/ABPTutorial">View ABPTutorial on GitHub</a>
+          </div>
+        </article>
+      </section>
       <section class="divided notice">
         <h2>Disclaimer</h2>
-        <p>We provide these tutorials and the accompanying software “as is”, without warranty. Please check any results independently. We accept no responsibility for errors, loss or damage arising from their use.</p>
+        <p>We provide these demos, tutorials and accompanying software “as is”, without warranty. Please check any results independently. We accept no responsibility for errors, loss or damage arising from their use.</p>
       </section>
     </div>
   </main>
