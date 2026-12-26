@@ -23,8 +23,8 @@ h3,.software h2{font-size:clamp(1.7rem,2.16vw,2.15rem);margin:1.3rem 0 .75rem}
 .mast{min-height:88px;gap:2rem}
 .brand,.mast a{color:var(--ink);text-decoration:none}
 .brand{font-weight:650;letter-spacing:-.045em;font-size:26px;gap:12px;white-space:nowrap}
-.mast nav{gap:clamp(1.35rem,2.65vw,2.6rem);font-size:16px;font-weight:500}
-.mast nav a{padding:8px 0 6px;border-bottom:2px solid transparent}
+.mast nav{gap:clamp(1.25rem,2.25vw,2.4rem);font-size:16px;font-weight:500;flex-wrap:wrap}
+.mast nav a{padding:8px 0 6px;border-bottom:2px solid transparent;white-space:nowrap}
 .mast nav a[aria-current],.mast nav a:hover{border-color:#e87336;color:var(--rust)}
 .hero{isolation:isolate;position:relative;background:#182a30;color:white;display:flex;align-items:center;min-height:clamp(350px,29vw,470px)}
 .hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
@@ -78,8 +78,8 @@ footer{background:var(--wash)}
 .action{display:inline-block;margin-top:1.6rem;background:var(--ink);padding:.7rem 1.3rem;border-radius:4px;color:white;text-decoration:none;font-size:16px;font-weight:500}
 .action:hover{background:var(--rust);color:#fff}
 .divided,.year{border-top:1px solid var(--line);margin-top:3.8rem;padding-top:2.8rem}
-.members,.former,.collaborators{margin-top:2rem}
-.collaborators{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem 2rem}
+.members,.former,.collaborators,.students{margin-top:2rem}
+.collaborators,.students{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem 2rem}
 .members{text-align:center}
 .members .portrait{width:min(70%,214px);border-width:3px}
 .members h3{margin-bottom:0}
@@ -104,15 +104,25 @@ footer{background:var(--wash)}
 .notice h2{font-size:1.85rem;margin-bottom:.8rem}
 .notice p{max-width:76ch;color:var(--muted);font-size:16px}
 .prose{font-size:1.2rem}
-@media(max-width:1040px){
+.modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 6%;margin-top:2rem}
+.modules .eyebrow{color:var(--rust)}
+.modules h3{margin:1rem 0}
+.modules p+p{margin-top:.85rem}
+.previous-modules{margin-top:1.2rem;line-height:1.5}
+.previous-modules li+li{margin-top:.75rem}
+.previous-modules span{color:var(--muted);white-space:nowrap;font-size:16px}
+.previous-modules span::before{content:" · ";padding:0 .35rem}
+@media(max-width:1100px){
   .wrap{width:90%}
   .mast{gap:1rem}
   .mast nav{gap:1.2rem}
   .hero:after{background:linear-gradient(90deg,#081b20ed 5%,#081b20bc 46%,transparent 86%)}
 }
-@media(max-width:880px){
+@media(max-width:950px){
   .mast{flex-direction:column;gap:.6rem;padding:1rem 0 .7rem}
-  .mast nav{width:100%;max-width:630px;gap:.6rem}
+  .mast nav{width:100%;max-width:720px;gap:.6rem}
+}
+@media(max-width:880px){
   .grid{grid-template-columns:1fr 1fr}
   .themes,.members{grid-template-columns:1fr}
   .themes article{display:block}
@@ -121,16 +131,19 @@ footer{background:var(--wash)}
   .section-title{max-width:640px;margin-inline:auto}
   .lead{grid-template-columns:1fr 2.3fr;align-items:start}
   .former{columns:2}
-  .collaborators{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .collaborators,.students{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tutorial{grid-template-columns:1fr;gap:2rem}
   .tutorial .figure{max-width:570px}
   .hero p:last-child{max-width:23em}
+}
+@media(max-width:740px){
+  .modules{grid-template-columns:1fr}
 }
 @media(max-width:620px){
   .wrap{width:89%}
   .brand{font-size:23px}
   .brand img{width:38px;height:38px}
-  .mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:.15rem .5rem;text-align:center;justify-items:center;font-size:15px}
+  .mast nav{justify-content:center;max-width:22.5rem;gap:.15rem clamp(.55rem,4vw,1.5rem);font-size:clamp(14px,4vw,15px)}
   .mast nav a{padding:.26rem 0}
   .hero .wrap{padding-block:3.5rem 2.7rem}
   .hero img{object-position:56% center}
@@ -146,7 +159,7 @@ footer{background:var(--wash)}
   .portrait{max-width:215px}
   .lead h2,.lead .role{text-align:center}
   .former{columns:1}
-  .collaborators{grid-template-columns:1fr}
+  .collaborators,.students{grid-template-columns:1fr}
   .foot{flex-direction:column;align-items:start}
   .foot div:last-child{text-align:left}
   .prose{font-size:1.1rem}
