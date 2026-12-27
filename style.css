@@ -103,6 +103,7 @@ footer{background:var(--wash)}
 .tutorial h3{margin:0}
 #tutorials>h2{margin-bottom:1.8rem}
 #demos .section-title{max-width:none}
+.demo-credits{max-width:86ch;margin-bottom:2.5rem;color:var(--muted);font-size:16px}
 .tutorial .figure{aspect-ratio:4/3}
 .notice h2{font-size:1.85rem;margin-bottom:.8rem}
 .notice p{max-width:76ch;color:var(--muted);font-size:16px}
