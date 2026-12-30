@@ -100,7 +100,8 @@ footer{background:var(--wash)}
 .ActiveJunctionModel img{transform:scale(1.1);object-position:50% 67%}
 .software article>p{margin-bottom:1rem}
 .tutorial{grid-template-columns: .9fr 1.1fr}
-.tutorial h3{margin:0}
+.tutorial h3{margin:0 0 1rem}
+.tutorial h3 span{color:var(--rust);font-size:.86em}
 #tutorials>h2{margin-bottom:1.8rem}
 #demos .section-title{max-width:none}
 .demo-credits{max-width:86ch;margin-bottom:2.5rem;color:var(--muted);font-size:16px}
